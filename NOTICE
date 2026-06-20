@@ -1,0 +1,15 @@
+mql-developer-skill
+===================
+
+Original code (SKILL.md, scripts/, examples/, conventions): MIT, (c) Ziwox / Ali.
+
+Third-party content:
+- references/mql4_docs.md, references/mql5_docs.md, their *_index.tsv files,
+  and references/mql4_toc.md / mql5_toc.md are converted from MetaQuotes'
+  official MQL4/MQL5 documentation (.chm help files).
+  These remain Copyright (c) MetaQuotes Ltd. and are included for convenience.
+  They are NOT covered by the MIT license above.
+
+If you publish a public fork, prefer regenerating references locally with
+scripts/build_references.py instead of redistributing MetaQuotes' material.
+See README "Copyright & licensing".

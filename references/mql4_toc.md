@@ -1,0 +1,693 @@
+# MQL4 Reference — Table of Contents
+
+Section headings mirror the official docs. Use: python3 scripts/search_docs.py <lang> "<title>" --show  (pages are in references/<lang>_docs.md)
+
+- MQL4 Reference → `index.md`
+  - MQL5 features → `mql5_language.md`
+    - Charts → `mql5_charts.md`
+    - Indicators → `mql5_indicators.md`
+    - Expert Advisors → `mql5_experts.md`
+    - MQL5 functions → `mql5_functions.md`
+      - Common Functions → `mql5_common.md`
+      - Array Functions → `mql5_array.md`
+      - Conversion Functions → `mql5_convert.md`
+      - Math Functions → `mql5_math.md`
+      - String Functions → `mql5_strings.md`
+      - Date and Time → `mql5_dateandtime.md`
+      - Account Information → `mql5_account.md`
+      - Checkup → `mql5_check.md`
+      - Event Handling → `mql5_event_handlers.md`
+      - Market Info → `mql5_marketinformation.md`
+      - Economic Calendar → `mql5_calendar.md`
+      - Timeseries and Indicators Access → `mql5_series.md`
+      - Custom Symbols → `mql5_customsymbols.md`
+      - Chart Operations → `mql5_chart_operations.md`
+      - Trade Functions → `mql5_trading.md`
+      - Trade Signals → `mql5_signals.md`
+      - Network Functions → `mql5_network.md`
+      - Global Variables of the Terminal → `mql5_globals.md`
+      - File Functions → `mql5_files.md`
+      - Custom Indicators → `mql5_customind.md`
+      - Object Functions → `mql5_objects.md`
+      - Technical Indicators → `mql5_tech_indicators.md`
+      - Working with Optimization Results → `mql5_optimization_frames.md`
+      - Working with Events → `mql5_eventfunctions.md`
+      - Working with OpenCL → `mql5_opencl.md`
+  - Language Basics → `basis.md`
+    - Syntax → `syntax.md`
+      - Comments → `commentaries.md`
+      - Identifiers → `identifiers.md`
+      - Reserved Words → `reserved.md`
+    - Data Types → `types.md`
+      - Integer Types → `integer.md`
+        - Char, Short, Int and Long Types → `integertypes.md`
+        - Character Constants → `symbolconstants.md`
+        - Datetime Type → `datetime.md`
+        - Color Type → `color.md`
+        - Bool Type → `boolconst.md`
+        - Enumerations → `enumeration.md`
+      - Real Types (double, float) → `double.md`
+      - String Type → `stringconst.md`
+      - Structures, Classes and Interfaces → `classes.md`
+      - Dynamic Array Object → `dynamic_array.md`
+      - Typecasting → `casting.md`
+      - Void Type and NULL Constant → `void.md`
+      - User-defined Types → `typedef.md`
+      - Object Pointers → `object_pointers.md`
+      - References: Modifier & and Keyword this → `this.md`
+    - Operations and Expressions → `operations.md`
+      - Expressions → `operexpression.md`
+      - Arithmetic Operations → `mathoperation.md`
+      - Assignment Operations → `assign.md`
+      - Operations of Relation → `relation.md`
+      - Boolean Operations → `bool.md`
+      - Bitwise Operations → `bit.md`
+      - Other Operations → `other.md`
+      - Precedence Rules → `rules.md`
+    - Operators → `operators.md`
+      - Compound Operator → `compound.md`
+      - Expression Operator → `expression.md`
+      - Return Operator → `return.md`
+      - Conditional Operator if-else → `if.md`
+      - Ternary Operator ?: → `ternary.md`
+      - Switch Operator → `switch.md`
+      - Loop Operator while → `while.md`
+      - Loop Operator for → `for.md`
+      - Loop Operator do while → `dowhile.md`
+      - Break Operator → `break.md`
+      - Continue Operator → `continue.md`
+      - Object Create Operator new → `newoperator.md`
+      - Object Delete Operator delete → `deleteoperator.md`
+    - Functions → `function.md`
+      - Function Call → `call.md`
+      - Passing Parameters → `parameterpass.md`
+      - Function Overloading → `functionoverload.md`
+      - Operation Overloading → `operationoverload.md`
+      - Description of External Functions → `extfunctions.md`
+      - Exporting Functions → `export.md`
+      - Event Handling Functions → `events.md`
+    - Variables → `variables.md`
+      - Local Variables → `local.md`
+      - Formal Parameters → `formal.md`
+      - Static Variables → `static.md`
+      - Global Variables → `global.md`
+      - Input Variables → `inputvariables.md`
+      - Extern Variables → `externvariables.md`
+      - Initialization of Variables → `initialization.md`
+      - Visibility Scope and Lifetime of Variables → `variable_scope.md`
+      - Creating and Deleting Objects → `object_live.md`
+    - Preprocessor → `preprosessor.md`
+      - Macro substitution (#define) → `constant.md`
+      - Program Properties (#property) → `compilation.md`
+      - Including Files (#include) → `include.md`
+      - Importing Functions  (#import) → `import.md`
+      - Conditional Compilation (#ifdef, #ifndef, #else, #endif) → `conditional_compilation.md`
+    - Object-Oriented Programming → `oop.md`
+      - Encapsulation and Extensibility of Types → `incapsulation.md`
+      - Inheritance → `inheritance.md`
+      - Polymorphism → `polymorphism.md`
+      - Overload → `overload.md`
+      - Virtual Functions → `virtual.md`
+      - Static Members of a Class → `staticmembers.md`
+      - Function Templates → `templates.md`
+      - Class Templates → `class_templates.md`
+      - Abstract Classes → `abstract_type.md`
+    - Updated MQL4 → `mql4changes.md`
+  - Constants, Enumerations and Structures → `constants.md`
+    - Chart Constants → `chartconstants.md`
+      - Types of Chart Events → `enum_chartevents.md`
+      - Chart Timeframes → `enum_timeframes.md`
+      - Chart Properties → `enum_chart_property.md`
+      - Positioning Constants → `enum_chart_position.md`
+      - Chart Representation → `chart_view.md`
+      - Examples of Working with the Chart → `charts_samples.md`
+    - Objects Constants → `objectconstants.md`
+      - Object Types → `enum_object.md`
+        - OBJ_VLINE → `obj_vline.md`
+        - OBJ_HLINE → `obj_hline.md`
+        - OBJ_TREND → `obj_trend.md`
+        - OBJ_TRENDBYANGLE → `obj_trendbyangle.md`
+        - OBJ_CYCLES → `obj_cycles.md`
+        - OBJ_CHANNEL → `obj_channel.md`
+        - OBJ_STDDEVCHANNEL → `obj_stddevchannel.md`
+        - OBJ_REGRESSION → `obj_regression.md`
+        - OBJ_PITCHFORK → `obj_pitchfork.md`
+        - OBJ_GANNLINE → `obj_gannline.md`
+        - OBJ_GANNFAN → `obj_gannfan.md`
+        - OBJ_GANNGRID → `obj_ganngrid.md`
+        - OBJ_FIBO → `obj_fibo.md`
+        - OBJ_FIBOTIMES → `obj_fibotimes.md`
+        - OBJ_FIBOFAN → `obj_fibofan.md`
+        - OBJ_FIBOARC → `obj_fiboarc.md`
+        - OBJ_FIBOCHANNEL → `obj_fibochannel.md`
+        - OBJ_EXPANSION → `obj_expansion.md`
+        - OBJ_RECTANGLE → `obj_rectangle.md`
+        - OBJ_TRIANGLE → `obj_triangle.md`
+        - OBJ_ELLIPSE → `obj_ellipse.md`
+        - OBJ_ARROW_THUMB_UP → `obj_arrow_thumb_up.md`
+        - OBJ_ARROW_THUMB_DOWN → `obj_arrow_thumb_down.md`
+        - OBJ_ARROW_UP → `obj_arrow_up.md`
+        - OBJ_ARROW_DOWN → `obj_arrow_down.md`
+        - OBJ_ARROW_STOP → `obj_arrow_stop.md`
+        - OBJ_ARROW_CHECK → `obj_arrow_check.md`
+        - OBJ_ARROW_LEFT_PRICE → `obj_arrow_left_price.md`
+        - OBJ_ARROW_RIGHT_PRICE → `obj_arrow_right_price.md`
+        - OBJ_ARROW_BUY → `obj_arrow_buy.md`
+        - OBJ_ARROW_SELL → `obj_arrow_sell.md`
+        - OBJ_ARROW → `obj_arrow.md`
+        - OBJ_TEXT → `obj_text.md`
+        - OBJ_LABEL → `obj_label.md`
+        - OBJ_BUTTON → `obj_button.md`
+        - OBJ_BITMAP → `obj_bitmap.md`
+        - OBJ_BITMAP_LABEL → `obj_bitmap_label.md`
+        - OBJ_EDIT → `obj_edit.md`
+        - OBJ_EVENT → `obj_event.md`
+        - OBJ_RECTANGLE_LABEL → `obj_rectangle_label.md`
+      - Object Properties → `enum_object_property.md`
+      - Methods of Object Binding → `enum_anchorpoint.md`
+      - Chart Corner → `enum_basecorner.md`
+      - Visibility of Objects → `visible.md`
+      - Gann Objects → `enum_gann_direction.md`
+      - Web Colors → `webcolors.md`
+      - Wingdings → `wingdings.md`
+      - Arrow codes → `arrows.md`
+    - Indicator Constants → `indicatorconstants.md`
+      - Price Constants → `prices.md`
+      - Series Array Identifiers → `seriesconst.md`
+      - Smoothing Methods → `enum_ma_method.md`
+      - Indicators Lines → `lines.md`
+      - Drawing Styles → `drawstyles.md`
+      - Custom Indicator Properties → `customindicatorproperties.md`
+    - Environment State → `environment_state.md`
+      - Client Terminal Properties → `terminalstatus.md`
+      - Running MQL4 Program Properties → `mql4_programm_info.md`
+      - Symbol Properties → `marketinfoconstants.md`
+      - Account Properties → `accountinformation.md`
+      - Testing Statistics → `statistics.md`
+    - Trade Constants → `tradingconstants.md`
+      - History Database Properties → `enum_series_info_integer.md`
+      - Order Properties → `orderproperties.md`
+      - Signal Properties → `signalproperties.md`
+    - Named Constants → `namedconstants.md`
+      - Predefined Macro Substitutions → `compilemacros.md`
+      - Mathematical Constants → `mathsconstants.md`
+      - Numerical Type Constants → `typeconstants.md`
+      - Uninitialization Reason Codes → `uninit.md`
+      - Checking Object Pointer → `enum_pointer_type.md`
+      - Other constants → `otherconstants.md`
+    - Data Structures → `structures.md`
+      - Structure of the Date Type → `mqldatetime.md`
+      - History Data Structure → `mqlrates.md`
+      - Structure for Current Prices → `mqltick.md`
+    - Codes of Errors and Warnings → `errorswarnings.md`
+      - Trade Server Return Codes → `enum_trade_return_codes.md`
+      - Compiler Warnings → `warningscompile.md`
+      - Compilation Errors → `errorscompile.md`
+      - Runtime Errors → `errorcodes.md`
+    - Input/Output Constants → `io_constants.md`
+      - File Opening Flags → `fileflags.md`
+      - File Properties → `enum_file_property_integer.md`
+      - In-File Position → `enum_file_position.md`
+      - Use of a Codepage → `codepageusage.md`
+      - MessageBox → `messbconstants.md`
+  - MQL4 programs → `runtime.md`
+    - Program Running → `running.md`
+    - Trade Permission → `tradepermission.md`
+    - Client Terminal Events → `event_fire.md`
+    - Resources → `resources.md`
+    - Call of Imported Functions → `imports.md`
+    - Runtime Errors → `errors.md`
+    - Operation of Programs in the Strategy Tester → `testing.md`
+  - Predefined Variables → `predefined.md`
+    - _Digits → `_digits.md`
+    - _Point → `_point.md`
+    - _LastError → `_lasterror.md`
+    - _Period → `_period.md`
+    - _RandomSeed → `_randomseed.md`
+    - _StopFlag → `_stopflag.md`
+    - _Symbol → `_symbol.md`
+    - _UninitReason → `_uninitreason.md`
+    - Ask → `ask.md`
+    - Bars → `bars.md`
+    - Bid → `bid.md`
+    - Close → `close.md`
+    - Digits → `digitsvar.md`
+    - High → `high.md`
+    - Low → `low.md`
+    - Open → `open.md`
+    - Point → `pointvar.md`
+    - Time → `time.md`
+    - Volume → `volume.md`
+  - Common Functions → `common.md`
+    - Alert → `alert.md`
+    - CheckPointer → `checkpointer.md`
+    - Comment → `comment.md`
+    - CryptEncode → `cryptencode.md`
+    - CryptDecode → `cryptdecode.md`
+    - DebugBreak → `debugbreak.md`
+    - ExpertRemove → `expertremove.md`
+    - GetPointer → `getpointer.md`
+    - GetTickCount → `gettickcount.md`
+    - GetMicrosecondCount → `getmicrosecondcount.md`
+    - MessageBox → `messagebox.md`
+    - PeriodSeconds → `periodseconds.md`
+    - PlaySound → `playsound.md`
+    - Print → `print.md`
+    - PrintFormat → `printformat.md`
+    - ResetLastError → `resetlasterror.md`
+    - ResourceCreate → `resourcecreate.md`
+    - ResourceFree → `resourcefree.md`
+    - ResourceReadImage → `resourcereadimage.md`
+    - ResourceSave → `resourcesave.md`
+    - SetUserError → `setusererror.md`
+    - SendFTP → `sendftp.md`
+    - SendMail → `sendmail.md`
+    - SendNotification → `sendnotification.md`
+    - Sleep → `sleep.md`
+    - TerminalClose → `terminalclose.md`
+    - TesterStatistics → `testerstatistics.md`
+    - TranslateKey → `translatekey.md`
+    - WebRequest → `webrequest.md`
+    - ZeroMemory → `zeromemory.md`
+  - Array Functions → `array.md`
+    - ArrayBsearch → `arraybsearch.md`
+    - ArrayCopy → `arraycopy.md`
+    - ArrayCompare → `arraycompare.md`
+    - ArrayFree → `arrayfree.md`
+    - ArrayGetAsSeries → `arraygetasseries.md`
+    - ArrayInitialize → `arrayinitialize.md`
+    - ArrayFill → `arrayfill.md`
+    - ArrayIsDynamic → `arrayisdynamic.md`
+    - ArrayIsSeries → `arrayisseries.md`
+    - ArrayMaximum → `arraymaximum.md`
+    - ArrayMinimum → `arrayminimum.md`
+    - ArrayRange → `arrayrange.md`
+    - ArrayResize → `arrayresize.md`
+    - ArraySetAsSeries → `arraysetasseries.md`
+    - ArraySize → `arraysize.md`
+    - ArraySort → `arraysort.md`
+    - ArrayCopyRates → `arraycopyrates.md`
+    - ArrayCopySeries → `arraycopyseries.md`
+    - ArrayDimension → `arraydimension.md`
+  - Conversion Functions → `convert.md`
+    - CharToString → `chartostring.md`
+    - CharArrayToString → `chararraytostring.md`
+    - ColorToARGB → `colortoargb.md`
+    - ColorToString → `colortostring.md`
+    - DoubleToString → `doubletostring.md`
+    - EnumToString → `enumtostring.md`
+    - IntegerToString → `integertostring.md`
+    - ShortToString → `shorttostring.md`
+    - ShortArrayToString → `shortarraytostring.md`
+    - TimeToString → `timetostring.md`
+    - NormalizeDouble → `normalizedouble.md`
+    - StringToCharArray → `stringtochararray.md`
+    - StringToColor → `stringtocolor.md`
+    - StringToDouble → `stringtodouble.md`
+    - StringToInteger → `stringtointeger.md`
+    - StringToShortArray → `stringtoshortarray.md`
+    - StringToTime → `stringtotime.md`
+    - StringFormat → `stringformat.md`
+    - CharToStr → `chartostr.md`
+    - DoubleToStr → `doubletostr.md`
+    - StrToDouble → `strtodouble.md`
+    - StrToInteger → `strtointeger.md`
+    - StrToTime → `strtotime.md`
+    - TimeToStr → `timetostr.md`
+  - Math Functions → `math.md`
+    - MathAbs → `mathabs.md`
+    - MathArccos → `matharccos.md`
+    - MathArcsin → `matharcsin.md`
+    - MathArctan → `matharctan.md`
+    - MathCeil → `mathceil.md`
+    - MathCos → `mathcos.md`
+    - MathExp → `mathexp.md`
+    - MathFloor → `mathfloor.md`
+    - MathLog → `mathlog.md`
+    - MathLog10 → `mathlog10.md`
+    - MathMax → `mathmax.md`
+    - MathMin → `mathmin.md`
+    - MathMod → `mathmod.md`
+    - MathPow → `mathpow.md`
+    - MathRand → `mathrand.md`
+    - MathRound → `mathround.md`
+    - MathSin → `mathsin.md`
+    - MathSqrt → `mathsqrt.md`
+    - MathSrand → `mathsrand.md`
+    - MathTan → `mathtan.md`
+    - MathIsValidNumber → `mathisvalidnumber.md`
+  - String Functions → `strings.md`
+    - StringAdd → `stringadd.md`
+    - StringBufferLen → `stringbufferlen.md`
+    - StringCompare → `stringcompare.md`
+    - StringConcatenate → `stringconcatenate.md`
+    - StringFill → `stringfill.md`
+    - StringFind → `stringfind.md`
+    - StringGetCharacter → `stringgetcharacter.md`
+    - StringInit → `stringinit.md`
+    - StringLen → `stringlen.md`
+    - StringReplace → `stringreplace.md`
+    - StringSetCharacter → `stringsetcharacter.md`
+    - StringSplit → `stringsplit.md`
+    - StringSubstr → `stringsubstr.md`
+    - StringToLower → `stringtolower.md`
+    - StringToUpper → `stringtoupper.md`
+    - StringTrimLeft → `stringtrimleft.md`
+    - StringTrimRight → `stringtrimright.md`
+    - StringGetChar → `stringgetchar.md`
+    - StringSetChar → `stringsetchar.md`
+  - Date and Time → `dateandtime.md`
+    - TimeCurrent → `timecurrent.md`
+    - TimeLocal → `timelocal.md`
+    - TimeGMT → `timegmt.md`
+    - TimeDaylightSavings → `timedaylightsavings.md`
+    - TimeGMTOffset → `timegmtoffset.md`
+    - TimeToStruct → `timetostruct.md`
+    - StructToTime → `structtotime.md`
+    - Day → `day.md`
+    - DayOfWeek → `dayofweek.md`
+    - DayOfYear → `dayofyear.md`
+    - Hour → `hour.md`
+    - Minute → `minute.md`
+    - Month → `month.md`
+    - Seconds → `seconds.md`
+    - TimeDay → `timeday.md`
+    - TimeDayOfWeek → `timedayofweek.md`
+    - TimeDayOfYear → `timedayofyear.md`
+    - TimeHour → `timehour.md`
+    - TimeMinute → `timeminute.md`
+    - TimeMonth → `timemonth.md`
+    - TimeSeconds → `timeseconds.md`
+    - TimeYear → `timeyear.md`
+    - Year → `year.md`
+  - Account Information → `account.md`
+    - AccountInfoDouble → `accountinfodouble.md`
+    - AccountInfoInteger → `accountinfointeger.md`
+    - AccountInfoString → `accountinfostring.md`
+    - AccountBalance → `accountbalance.md`
+    - AccountCredit → `accountcredit.md`
+    - AccountCompany → `accountcompany.md`
+    - AccountCurrency → `accountcurrency.md`
+    - AccountEquity → `accountequity.md`
+    - AccountFreeMargin → `accountfreemargin.md`
+    - AccountFreeMarginCheck → `accountfreemargincheck.md`
+    - AccountFreeMarginMode → `accountfreemarginmode.md`
+    - AccountLeverage → `accountleverage.md`
+    - AccountMargin → `accountmargin.md`
+    - AccountName → `accountname.md`
+    - AccountNumber → `accountnumber.md`
+    - AccountProfit → `accountprofit.md`
+    - AccountServer → `accountserver.md`
+    - AccountStopoutLevel → `accountstopoutlevel.md`
+    - AccountStopoutMode → `accountstopoutmode.md`
+  - Checkup → `check.md`
+    - GetLastError → `getlasterror.md`
+    - IsStopped → `isstopped.md`
+    - UninitializeReason → `uninitializereason.md`
+    - MQLInfoInteger → `mqlinfointeger.md`
+    - MQLInfoString → `mqlinfostring.md`
+    - MQLSetInteger → `mqlsetinteger.md`
+    - TerminalInfoInteger → `terminalinfointeger.md`
+    - TerminalInfoDouble → `terminalinfodouble.md`
+    - TerminalInfoString → `terminalinfostring.md`
+    - Symbol → `symbol.md`
+    - Period → `period.md`
+    - Digits → `digits.md`
+    - Point → `point.md`
+    - IsConnected → `isconnected.md`
+    - IsDemo → `isdemo.md`
+    - IsDllsAllowed → `isdllsallowed.md`
+    - IsExpertEnabled → `isexpertenabled.md`
+    - IsLibrariesAllowed → `islibrariesallowed.md`
+    - IsOptimization → `isoptimization.md`
+    - IsTesting → `istesting.md`
+    - IsTradeAllowed → `istradeallowed.md`
+    - IsTradeContextBusy → `istradecontextbusy.md`
+    - IsVisualMode → `isvisualmode.md`
+    - TerminalCompany → `terminalcompany.md`
+    - TerminalName → `terminalname.md`
+    - TerminalPath → `terminalpath.md`
+  - Market Info → `marketinformation.md`
+    - MarketInfo → `marketinfo.md`
+    - SymbolsTotal → `symbolstotal.md`
+    - SymbolName → `symbolname.md`
+    - SymbolSelect → `symbolselect.md`
+    - SymbolInfoDouble → `symbolinfodouble.md`
+    - SymbolInfoInteger → `symbolinfointeger.md`
+    - SymbolInfoString → `symbolinfostring.md`
+    - SymbolInfoTick → `symbolinfotick.md`
+    - SymbolInfoSessionQuote → `symbolinfosessionquote.md`
+    - SymbolInfoSessionTrade → `symbolinfosessiontrade.md`
+  - Timeseries and Indicators Access → `series.md`
+    - Indexing Direction in Arrays, Buffers and Timeseries → `bufferdirection.md`
+    - SeriesInfoInteger → `seriesinfointeger.md`
+    - RefreshRates → `refreshrates.md`
+    - CopyRates → `copyrates.md`
+    - CopyTime → `copytime.md`
+    - CopyOpen → `copyopen.md`
+    - CopyHigh → `copyhigh.md`
+    - CopyLow → `copylow.md`
+    - CopyClose → `copyclose.md`
+    - CopyTickVolume → `copytickvolume.md`
+    - Bars → `barsfunction.md`
+    - iBars → `ibars.md`
+    - iBarShift → `ibarshift.md`
+    - iClose → `iclose.md`
+    - iHigh → `ihigh.md`
+    - iHighest → `ihighest.md`
+    - iLow → `ilow.md`
+    - iLowest → `ilowest.md`
+    - iOpen → `iopen.md`
+    - iTime → `itime.md`
+    - iVolume → `ivolume.md`
+  - Chart Operations → `chart_operations.md`
+    - ChartApplyTemplate → `chartapplytemplate.md`
+    - ChartSaveTemplate → `chartsavetemplate.md`
+    - ChartWindowFind → `chartwindowfind.md`
+    - ChartTimePriceToXY → `charttimepricetoxy.md`
+    - ChartXYToTimePrice → `chartxytotimeprice.md`
+    - ChartOpen → `chartopen.md`
+    - ChartFirst → `chartfirst.md`
+    - ChartNext → `chartnext.md`
+    - ChartClose → `chartclose.md`
+    - ChartSymbol → `chartsymbol.md`
+    - ChartPeriod → `chartperiod.md`
+    - ChartRedraw → `chartredraw.md`
+    - ChartSetDouble → `chartsetdouble.md`
+    - ChartSetInteger → `chartsetinteger.md`
+    - ChartSetString → `chartsetstring.md`
+    - ChartGetDouble → `chartgetdouble.md`
+    - ChartGetInteger → `chartgetinteger.md`
+    - ChartGetString → `chartgetstring.md`
+    - ChartNavigate → `chartnavigate.md`
+    - ChartID → `chartid.md`
+    - ChartIndicatorDelete → `chartindicatordelete.md`
+    - ChartIndicatorName → `chartindicatorname.md`
+    - ChartIndicatorsTotal → `chartindicatorstotal.md`
+    - ChartWindowOnDropped → `chartwindowondropped.md`
+    - ChartPriceOnDropped → `chartpriceondropped.md`
+    - ChartTimeOnDropped → `charttimeondropped.md`
+    - ChartXOnDropped → `chartxondropped.md`
+    - ChartYOnDropped → `chartyondropped.md`
+    - ChartSetSymbolPeriod → `chartsetsymbolperiod.md`
+    - ChartScreenShot → `chartscreenshot.md`
+    - Period → `periodwindow.md`
+    - Symbol → `symbolwindow.md`
+    - WindowBarsPerChart → `windowbarsperchart.md`
+    - WindowExpertName → `windowexpertname.md`
+    - WindowFind → `windowfind.md`
+    - WindowFirstVisibleBar → `windowfirstvisiblebar.md`
+    - WindowHandle → `windowhandle.md`
+    - WindowIsVisible → `windowisvisible.md`
+    - WindowOnDropped → `windowondropped.md`
+    - WindowPriceMax → `windowpricemax.md`
+    - WindowPriceMin → `windowpricemin.md`
+    - WindowPriceOnDropped → `windowpriceondropped.md`
+    - WindowRedraw → `windowredraw.md`
+    - WindowScreenShot → `windowscreenshot.md`
+    - WindowTimeOnDropped → `windowtimeondropped.md`
+    - WindowsTotal → `windowstotal.md`
+    - WindowXOnDropped → `windowxondropped.md`
+    - WindowYOnDropped → `windowyondropped.md`
+  - Trade Functions → `trading.md`
+    - OrderClose → `orderclose.md`
+    - OrderCloseBy → `ordercloseby.md`
+    - OrderClosePrice → `ordercloseprice.md`
+    - OrderCloseTime → `orderclosetime.md`
+    - OrderComment → `ordercomment.md`
+    - OrderCommission → `ordercommission.md`
+    - OrderDelete → `orderdelete.md`
+    - OrderExpiration → `orderexpiration.md`
+    - OrderLots → `orderlots.md`
+    - OrderMagicNumber → `ordermagicnumber.md`
+    - OrderModify → `ordermodify.md`
+    - OrderOpenPrice → `orderopenprice.md`
+    - OrderOpenTime → `orderopentime.md`
+    - OrderPrint → `orderprint.md`
+    - OrderProfit → `orderprofit.md`
+    - OrderSelect → `orderselect.md`
+    - OrderSend → `ordersend.md`
+    - OrdersHistoryTotal → `ordershistorytotal.md`
+    - OrderStopLoss → `orderstoploss.md`
+    - OrdersTotal → `orderstotal.md`
+    - OrderSwap → `orderswap.md`
+    - OrderSymbol → `ordersymbol.md`
+    - OrderTakeProfit → `ordertakeprofit.md`
+    - OrderTicket → `orderticket.md`
+    - OrderType → `ordertype.md`
+  - Trade Signals → `signals.md`
+    - SignalBaseGetDouble → `signalbasegetdouble.md`
+    - SignalBaseGetInteger → `signalbasegetinteger.md`
+    - SignalBaseGetString → `signalbasegetstring.md`
+    - SignalBaseSelect → `signalbaseselect.md`
+    - SignalBaseTotal → `signalbasetotal.md`
+    - SignalInfoGetDouble → `signalinfogetdouble.md`
+    - SignalInfoGetInteger → `signalinfogetinteger.md`
+    - SignalInfoGetString → `signalinfogetstring.md`
+    - SignalInfoSetDouble → `signalinfosetdouble.md`
+    - SignalInfoSetInteger → `signalinfosetinteger.md`
+    - SignalSubscribe → `signalsubscribe.md`
+    - SignalUnsubscribe → `signalunsubscribe.md`
+  - Global Variables of the Terminal → `globals.md`
+    - GlobalVariableCheck → `globalvariablecheck.md`
+    - GlobalVariableTime → `globalvariabletime.md`
+    - GlobalVariableDel → `globalvariabledel.md`
+    - GlobalVariableGet → `globalvariableget.md`
+    - GlobalVariableName → `globalvariablename.md`
+    - GlobalVariableSet → `globalvariableset.md`
+    - GlobalVariablesFlush → `globalvariablesflush.md`
+    - GlobalVariableTemp → `globalvariabletemp.md`
+    - GlobalVariableSetOnCondition → `globalvariablesetoncondition.md`
+    - GlobalVariablesDeleteAll → `globalvariablesdeleteall.md`
+    - GlobalVariablesTotal → `globalvariablestotal.md`
+  - File Functions → `files.md`
+    - FileFindFirst → `filefindfirst.md`
+    - FileFindNext → `filefindnext.md`
+    - FileFindClose → `filefindclose.md`
+    - FileIsExist → `fileisexist.md`
+    - FileOpen → `fileopen.md`
+    - FileClose → `fileclose.md`
+    - FileCopy → `filecopy.md`
+    - FileDelete → `filedelete.md`
+    - FileMove → `filemove.md`
+    - FileFlush → `fileflush.md`
+    - FileGetInteger → `filegetinteger.md`
+    - FileIsEnding → `fileisending.md`
+    - FileIsLineEnding → `fileislineending.md`
+    - FileReadArray → `filereadarray.md`
+    - FileReadBool → `filereadbool.md`
+    - FileReadDatetime → `filereaddatetime.md`
+    - FileReadDouble → `filereaddouble.md`
+    - FileReadFloat → `filereadfloat.md`
+    - FileReadInteger → `filereadinteger.md`
+    - FileReadLong → `filereadlong.md`
+    - FileReadNumber → `filereadnumber.md`
+    - FileReadString → `filereadstring.md`
+    - FileReadStruct → `filereadstruct.md`
+    - FileSeek → `fileseek.md`
+    - FileSize → `filesize.md`
+    - FileTell → `filetell.md`
+    - FileWrite → `filewrite.md`
+    - FileWriteArray → `filewritearray.md`
+    - FileWriteDouble → `filewritedouble.md`
+    - FileWriteFloat → `filewritefloat.md`
+    - FileWriteInteger → `filewriteinteger.md`
+    - FileWriteLong → `filewritelong.md`
+    - FileWriteString → `filewritestring.md`
+    - FileWriteStruct → `filewritestruct.md`
+    - FolderCreate → `foldercreate.md`
+    - FolderDelete → `folderdelete.md`
+    - FolderClean → `folderclean.md`
+    - FileOpenHistory → `fileopenhistory.md`
+  - Custom Indicators → `customind.md`
+    - HideTestIndicators → `hidetestindicators.md`
+    - IndicatorSetDouble → `indicatorsetdouble.md`
+    - IndicatorSetInteger → `indicatorsetinteger.md`
+    - IndicatorSetString → `indicatorsetstring.md`
+    - SetIndexBuffer → `setindexbuffer.md`
+    - IndicatorBuffers → `indicatorbuffers.md`
+    - IndicatorCounted → `indicatorcounted.md`
+    - IndicatorDigits → `indicatordigits.md`
+    - IndicatorShortName → `indicatorshortname.md`
+    - SetIndexArrow → `setindexarrow.md`
+    - SetIndexDrawBegin → `setindexdrawbegin.md`
+    - SetIndexEmptyValue → `setindexemptyvalue.md`
+    - SetIndexLabel → `setindexlabel.md`
+    - SetIndexShift → `setindexshift.md`
+    - SetIndexStyle → `setindexstyle.md`
+    - SetLevelStyle → `setlevelstyle.md`
+    - SetLevelValue → `setlevelvalue.md`
+  - Object Functions → `objects.md`
+    - ObjectCreate → `objectcreate.md`
+    - ObjectName → `objectname.md`
+    - ObjectDelete → `objectdelete.md`
+    - ObjectsDeleteAll → `objectsdeleteall.md`
+    - ObjectFind → `objectfind.md`
+    - ObjectGetTimeByValue → `objectgettimebyvalue.md`
+    - ObjectGetValueByTime → `objectgetvaluebytime.md`
+    - ObjectMove → `objectmove.md`
+    - ObjectsTotal → `objectstotal.md`
+    - ObjectGetDouble → `objectgetdouble.md`
+    - ObjectGetInteger → `objectgetinteger.md`
+    - ObjectGetString → `objectgetstring.md`
+    - ObjectSetDouble → `objectsetdouble.md`
+    - ObjectSetInteger → `objectsetinteger.md`
+    - ObjectSetString → `objectsetstring.md`
+    - TextSetFont → `textsetfont.md`
+    - TextOut → `textout.md`
+    - TextGetSize → `textgetsize.md`
+    - ObjectDescription → `objectdescription.md`
+    - ObjectGet → `objectget.md`
+    - ObjectGetFiboDescription → `objectgetfibodescription.md`
+    - ObjectGetShiftByValue → `objectgetshiftbyvalue.md`
+    - ObjectGetValueByShift → `objectgetvaluebyshift.md`
+    - ObjectSet → `objectset.md`
+    - ObjectSetFiboDescription → `objectsetfibodescription.md`
+    - ObjectSetText → `objectsettext.md`
+    - ObjectType → `objecttype.md`
+  - Technical Indicators → `indicators.md`
+    - iAC → `iac.md`
+    - iAD → `iad.md`
+    - iADX → `iadx.md`
+    - iAlligator → `ialligator.md`
+    - iAO → `iao.md`
+    - iATR → `iatr.md`
+    - iBearsPower → `ibearspower.md`
+    - iBands → `ibands.md`
+    - iBandsOnArray → `ibandsonarray.md`
+    - iBullsPower → `ibullspower.md`
+    - iCCI → `icci.md`
+    - iCCIOnArray → `iccionarray.md`
+    - iCustom → `icustom.md`
+    - iDeMarker → `idemarker.md`
+    - iEnvelopes → `ienvelopes.md`
+    - iEnvelopesOnArray → `ienvelopesonarray.md`
+    - iForce → `iforce.md`
+    - iFractals → `ifractals.md`
+    - iGator → `igator.md`
+    - iIchimoku → `iichimoku.md`
+    - iBWMFI → `ibwmfi.md`
+    - iMomentum → `imomentum.md`
+    - iMomentumOnArray → `imomentumonarray.md`
+    - iMFI → `imfi.md`
+    - iMA → `ima.md`
+    - iMAOnArray → `imaonarray.md`
+    - iOsMA → `iosma.md`
+    - iMACD → `imacd.md`
+    - iOBV → `iobv.md`
+    - iSAR → `isar.md`
+    - iRSI → `irsi.md`
+    - iRSIOnArray → `irsionarray.md`
+    - iRVI → `irvi.md`
+    - iStdDev → `istddev.md`
+    - iStdDevOnArray → `istddevonarray.md`
+    - iStochastic → `istochastic.md`
+    - iWPR → `iwpr.md`
+  - Working with Events → `eventfunctions.md`
+    - EventSetMillisecondTimer → `eventsetmillisecondtimer.md`
+    - EventSetTimer → `eventsettimer.md`
+    - EventKillTimer → `eventkilltimer.md`
+    - EventChartCustom → `eventchartcustom.md`
+  - Obsolete functions → `obsolete.md`
+  - List of MQL4 Functions → `function_indices.md`
+  - List of MQL4 Constants → `constant_indices.md`

@@ -1,0 +1,13 @@
+# Rename this to .gitignore for a PUBLIC repo to avoid redistributing
+# MetaQuotes' documentation. Users regenerate with scripts/build_references.py.
+__pycache__/
+*.pyc
+.DS_Store
+*.chm
+references/mql4_docs.md
+references/mql5_docs.md
+references/mql4_docs_index.tsv
+references/mql5_docs_index.tsv
+references/mql4_toc.md
+references/mql5_toc.md
+dist/mql-developer.skill

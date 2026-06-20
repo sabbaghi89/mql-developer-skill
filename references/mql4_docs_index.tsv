@@ -1,0 +1,681 @@
+abstract_type.md	Abstract Classes	1
+account.md	Account Information	3300
+mql5_account.md	Account Information	999291
+accountinformation.md	Account Properties	11424
+accountbalance.md	AccountBalance	4512
+accountcompany.md	AccountCompany	4833
+accountcredit.md	AccountCredit	5183
+accountcurrency.md	AccountCurrency	5458
+accountequity.md	AccountEquity	5750
+accountfreemargin.md	AccountFreeMargin	6081
+accountfreemargincheck.md	AccountFreeMarginCheck	6392
+accountfreemarginmode.md	AccountFreeMarginMode	7260
+accountinfodouble.md	AccountInfoDouble	8121
+accountinfointeger.md	AccountInfoInteger	9312
+accountinfostring.md	AccountInfoString	16360
+accountleverage.md	AccountLeverage	17156
+accountmargin.md	AccountMargin	17457
+accountname.md	AccountName	17732
+accountnumber.md	AccountNumber	17976
+accountprofit.md	AccountProfit	18230
+accountserver.md	AccountServer	18505
+accountstopoutlevel.md	AccountStopoutLevel	18756
+accountstopoutmode.md	AccountStopoutMode	19051
+alert.md	Alert	19676
+mathoperation.md	Arithmetic Operations	967232
+array.md	Array Functions	20777
+mql5_array.md	Array Functions	999725
+arraybsearch.md	ArrayBsearch	22648
+arraycompare.md	ArrayCompare	26547
+arraycopy.md	ArrayCopy	28077
+arraycopyrates.md	ArrayCopyRates	30249
+arraycopyseries.md	ArrayCopySeries	35171
+arraydimension.md	ArrayDimension	37497
+arrayfill.md	ArrayFill	38015
+arrayfree.md	ArrayFree	39511
+arraygetasseries.md	ArrayGetAsSeries	55835
+arrayinitialize.md	ArrayInitialize	60229
+arrayisdynamic.md	ArrayIsDynamic	63303
+arrayisseries.md	ArrayIsSeries	66642
+arraymaximum.md	ArrayMaximum	68601
+arrayminimum.md	ArrayMinimum	69601
+arrayrange.md	ArrayRange	70601
+arrayresize.md	ArrayResize	71659
+arraysetasseries.md	ArraySetAsSeries	75808
+arraysize.md	ArraySize	78705
+arraysort.md	ArraySort	80608
+arrows.md	Arrow codes	82659
+ask.md	Ask	90038
+assign.md	Assignment Operations	90469
+bars.md	Bars	92326
+barsfunction.md	Bars	92525
+bid.md	Bid	94784
+bit.md	Bitwise Operations	95230
+boolconst.md	Bool Type	100757
+bool.md	Boolean Operations	98383
+break.md	Break Operator	101978
+imports.md	Call of Imported Functions	859054
+integertypes.md	Char, Short, Int and Long Types	915399
+symbolconstants.md	Character Constants	1822719
+chararraytostring.md	CharArrayToString	121344
+enum_basecorner.md	Chart Corner	482753
+chart_operations.md	Chart Operations	122218
+mql5_chart_operations.md	Chart Operations	1003464
+enum_chart_property.md	Chart Properties	486268
+chart_view.md	Chart Representation	126561
+enum_timeframes.md	Chart Timeframes	521476
+chartapplytemplate.md	ChartApplyTemplate	128037
+chartclose.md	ChartClose	132806
+chartfirst.md	ChartFirst	137188
+chartgetdouble.md	ChartGetDouble	137366
+chartgetinteger.md	ChartGetInteger	139166
+chartgetstring.md	ChartGetString	140969
+chartid.md	ChartID	142569
+chartindicatordelete.md	ChartIndicatorDelete	142719
+chartindicatorname.md	ChartIndicatorName	148028
+chartindicatorstotal.md	ChartIndicatorsTotal	149498
+chartnavigate.md	ChartNavigate	150277
+chartnext.md	ChartNext	154311
+chartopen.md	ChartOpen	155323
+chartostr.md	CharToStr	156124
+chartostring.md	CharToString	156542
+chartperiod.md	ChartPeriod	156856
+chartpriceondropped.md	ChartPriceOnDropped	157217
+chartredraw.md	ChartRedraw	157605
+mql5_charts.md	Charts	1006875
+chartconstants.md	Charts constants	133105
+chartsavetemplate.md	ChartSaveTemplate	256649
+chartscreenshot.md	ChartScreenShot	264695
+chartsetdouble.md	ChartSetDouble	270679
+chartsetinteger.md	ChartSetInteger	271445
+chartsetstring.md	ChartSetString	272528
+chartsetsymbolperiod.md	ChartSetSymbolPeriod	273927
+chartsymbol.md	ChartSymbol	275131
+charttimeondropped.md	ChartTimeOnDropped	275485
+charttimepricetoxy.md	ChartTimePriceToXY	275873
+chartwindowfind.md	ChartWindowFind	277277
+chartwindowondropped.md	ChartWindowOnDropped	280355
+chartxondropped.md	ChartXOnDropped	280921
+chartxytotimeprice.md	ChartXYToTimePrice	281346
+chartyondropped.md	ChartYOnDropped	284446
+enum_pointer_type.md	Checking Object Pointer	519874
+checkpointer.md	CheckPointer	286533
+check.md	Checkup	284757
+mql5_check.md	Checkup	1008842
+class_templates.md	Class Templates	287955
+event_fire.md	Client Terminal Events	553557
+terminalstatus.md	Client Terminal Properties	1851840
+close.md	Close	327265
+errorswarnings.md	Codes of Errors and Warnings	553407
+color.md	Color Type	329052
+colortoargb.md	ColorToARGB	330413
+colortostring.md	ColorToString	334154
+comment.md	Comment	334969
+commentaries.md	Comments	336677
+common.md	Common Functions	337222
+mql5_common.md	Common Functions	1009989
+errorscompile.md	Compilation Errors	539218
+warningscompile.md	Compiler Warnings	1940033
+compound.md	Compound Operator	347950
+conditional_compilation.md	Conditional Compilation (#ifdef, #ifndef, #else, #endif)	348286
+if.md	Conditional Operator if-else	836385
+continue.md	Continue Operator	408228
+convert.md	Conversion Functions	408755
+mql5_convert.md	Conversion Functions	1012473
+copyclose.md	CopyClose	411124
+copyhigh.md	CopyHigh	415209
+copylow.md	CopyLow	421032
+copyopen.md	CopyOpen	425089
+copyrates.md	CopyRates	429176
+copytickvolume.md	CopyTickVolume	434092
+copytime.md	CopyTime	440286
+object_live.md	Creating and Deleting Objects	1517634
+cryptdecode.md	CryptDecode	444723
+cryptencode.md	CryptEncode	445457
+customindicatorproperties.md	Custom Indicator Properties	450754
+customind.md	Custom Indicators	447937
+mql5_customind.md	Custom Indicators	1014333
+mql5_customsymbols.md	Custom Symbols	1015435
+structures.md	Data Structures	1820124
+types.md	Data Types	1918722
+dateandtime.md	Date and Time	456332
+mql5_dateandtime.md	Date and Time	1017759
+datetime.md	Datetime Type	459054
+day.md	Day	460980
+dayofweek.md	DayOfWeek	461294
+dayofyear.md	DayOfYear	461729
+debugbreak.md	DebugBreak	462174
+extfunctions.md	Description of External Functions	588166
+digits.md	Digits	463078
+digitsvar.md	Digits	463405
+doubletostr.md	DoubleToStr	471041
+doubletostring.md	DoubleToString	471587
+drawstyles.md	Drawing Styles	474102
+dynamic_array.md	Dynamic Array Object	475365
+mql5_calendar.md	Economic Calendar	1001625
+incapsulation.md	Encapsulation and Extensibility of Types	862313
+enumeration.md	Enumerations	525162
+enumtostring.md	EnumToString	526659
+environment_state.md	Environment State	528401
+eventfunctions.md	Event Functions	565796
+mql5_event_handlers.md	Event Handling	1018772
+events.md	Event Handling Functions	567085
+eventchartcustom.md	EventChartCustom	556912
+eventkilltimer.md	EventKillTimer	566356
+eventsetmillisecondtimer.md	EventSetMillisecondTimer	579804
+eventsettimer.md	EventSetTimer	581354
+charts_samples.md	Examples of Working with the Chart	158138
+mql5_experts.md	Expert Advisors	1023285
+expertremove.md	ExpertRemove	582612
+export.md	Exporting Functions	584702
+expression.md	Expression Operator	585614
+operexpression.md	Expressions	1618951
+externvariables.md	Extern variables	586248
+files.md	File Functions	674178
+mql5_files.md	File Functions	1025249
+fileflags.md	File Opening Flags	605762
+enum_file_property_integer.md	File Properties	502190
+fileclose.md	FileClose	590209
+filecopy.md	FileCopy	591719
+filedelete.md	FileDelete	595632
+filefindclose.md	FileFindClose	598876
+filefindfirst.md	FileFindFirst	600480
+filefindnext.md	FileFindNext	603822
+fileflush.md	FileFlush	608975
+filegetinteger.md	FileGetInteger	611230
+fileisending.md	FileIsEnding	615402
+fileisexist.md	FileIsExist	617191
+fileislineending.md	FileIsLineEnding	620656
+filemove.md	FileMove	624391
+fileopen.md	FileOpen	627950
+fileopenhistory.md	FileOpenHistory	632276
+filereadarray.md	FileReadArray	634060
+filereadbool.md	FileReadBool	636744
+filereaddatetime.md	FileReadDatetime	641951
+filereaddouble.md	FileReadDouble	647022
+filereadfloat.md	FileReadFloat	651596
+filereadinteger.md	FileReadInteger	654511
+filereadlong.md	FileReadLong	660005
+filereadnumber.md	FileReadNumber	664251
+filereadstring.md	FileReadString	664729
+filereadstruct.md	FileReadStruct	667267
+fileseek.md	FileSeek	678119
+filesize.md	FileSize	683319
+filetell.md	FileTell	686247
+filewrite.md	FileWrite	690631
+filewritearray.md	FileWriteArray	696089
+filewritedouble.md	FileWriteDouble	700339
+filewritefloat.md	FileWriteFloat	705457
+filewriteinteger.md	FileWriteInteger	709680
+filewritelong.md	FileWriteLong	716495
+filewritestring.md	FileWriteString	721071
+filewritestruct.md	FileWriteStruct	726688
+folderclean.md	FolderClean	732992
+foldercreate.md	FolderCreate	738376
+folderdelete.md	FolderDelete	742841
+formal.md	Formal Parameters	749884
+call.md	Function Call	106845
+functionoverload.md	Function Overloading	782869
+templates.md	Function Templates	1839579
+function.md	Functions	752015
+enum_gann_direction.md	Gann Objects	503752
+getlasterror.md	GetLastError	788363
+getpointer.md	GetPointer	790667
+getmicrosecondcount.md	GetTickCount	788758
+gettickcount.md	GetTickCount	796111
+global.md	Global Variables	797749
+globals.md	Global Variables of the Terminal	798935
+mql5_globals.md	Global Variables of the Terminal	1031115
+globalvariablecheck.md	GlobalVariableCheck	800639
+globalvariabledel.md	GlobalVariableDel	801157
+globalvariableget.md	GlobalVariableGet	801724
+globalvariablename.md	GlobalVariableName	802894
+globalvariablesdeleteall.md	GlobalVariablesDeleteAll	803559
+globalvariableset.md	GlobalVariableSet	804853
+globalvariablesetoncondition.md	GlobalVariableSetOnCondition	805884
+globalvariablesflush.md	GlobalVariablesFlush	807065
+globalvariablestotal.md	GlobalVariablesTotal	807540
+globalvariabletemp.md	GlobalVariableTemp	808027
+globalvariabletime.md	GlobalVariableTime	808885
+hidetestindicators.md	HideTestIndicators	809576
+high.md	High	810421
+mqlrates.md	History Data Structure	1061977
+enum_series_info_integer.md	History Database Properties	520730
+hour.md	Hour	811130
+iac.md	iAC	811634
+iad.md	iAD	812425
+iadx.md	iADX	813190
+ialligator.md	iAlligator	814455
+iao.md	iAO	816622
+iatr.md	iATR	817358
+ibands.md	iBands	818217
+ibandsonarray.md	iBandsOnArray	819693
+ibars.md	iBars	821360
+ibarshift.md	iBarShift	822073
+ibearspower.md	iBearsPower	823220
+ibullspower.md	iBullsPower	824242
+ibwmfi.md	iBWMFI	825280
+icci.md	iCCI	826056
+iccionarray.md	iCCIOnArray	827128
+iclose.md	iClose	828388
+icustom.md	iCustom	829645
+idemarker.md	iDeMarker	831508
+identifiers.md	Identifiers	832370
+ienvelopes.md	iEnvelopes	832885
+ienvelopesonarray.md	iEnvelopesOnArray	834541
+iforce.md	iForce	837434
+ifractals.md	iFractals	838595
+igator.md	iGator	839509
+ihigh.md	iHigh	841650
+ihighest.md	iHighest	842894
+iichimoku.md	iIchimoku	844332
+ilow.md	iLow	845730
+ilowest.md	iLowest	846973
+ima.md	iMA	848372
+imacd.md	iMACD	849675
+imaonarray.md	iMAOnArray	851310
+imfi.md	iMFI	853077
+imomentum.md	iMomentum	853971
+imomentumonarray.md	iMomentumOnArray	855065
+import.md	Importing Functions (#import)	856358
+enum_file_position.md	In-File Position	501586
+include.md	Including Files (#include)	866484
+bufferdirection.md	Indexing Direction in Arrays, Buffers and Timeseries	102461
+indicatorbuffers.md	IndicatorBuffers	868629
+indicatorcounted.md	IndicatorCounted	873361
+indicatordigits.md	IndicatorDigits	874558
+mql5_indicators.md	Indicators	1032332
+indicatorconstants.md	Indicators constants	871748
+lines.md	Indicators Lines	939166
+indicatorsetdouble.md	IndicatorSetDouble	878851
+indicatorsetinteger.md	IndicatorSetInteger	882757
+indicatorsetstring.md	IndicatorSetString	888903
+indicatorshortname.md	IndicatorShortName	892084
+inheritance.md	Inheritance	893022
+initialization.md	Initialization of Variables	904466
+inputvariables.md	Input Variables	907130
+io_constants.md	Input/Output Constants	918375
+integer.md	Integer Types	913648
+integertostring.md	IntegerToString	914686
+iobv.md	iOBV	918472
+iopen.md	iOpen	919378
+iosma.md	iOsMA	920582
+irsi.md	iRSI	921882
+irsionarray.md	iRSIOnArray	922932
+irvi.md	iRVI	924178
+isar.md	iSAR	925191
+isconnected.md	IsConnected	926263
+isdemo.md	IsDemo	926696
+isdllsallowed.md	IsDllsAllowed	927043
+isexpertenabled.md	IsExpertEnabled	927699
+islibrariesallowed.md	IsLibrariesAllowed	928064
+isoptimization.md	IsOptimization	928617
+isstopped.md	IsStopped	928976
+istddev.md	iStdDev	929447
+istddevonarray.md	iStdDevOnArray	930711
+istesting.md	IsTesting	932163
+istochastic.md	iStochastic	932479
+istradeallowed.md	IsTradeAllowed	934082
+istradecontextbusy.md	IsTradeContextBusy	935018
+isvisualmode.md	IsVisualMode	935402
+itime.md	iTime	935759
+ivolume.md	iVolume	937002
+iwpr.md	iWPR	938266
+basis.md	Language Basics	93863
+constant_indices.md	List of MQL4 Constants	354008
+function_indices.md	List of MQL4 Functions	754911
+local.md	Local Variables	940126
+dowhile.md	Loop Operator do while	472899
+for.md	Loop Operator for	748320
+while.md	Loop Operator while	1951640
+low.md	Low	943344
+constant.md	Macro substitution (#define)	350780
+marketinformation.md	Market Info	956045
+mql5_marketinformation.md	Market Info	1036114
+marketinfo.md	MarketInfo	944044
+math.md	Math Functions	958324
+mql5_math.md	Math Functions	1037931
+mathabs.md	MathAbs	959883
+matharccos.md	MathArccos	960266
+matharcsin.md	MathArcsin	960800
+matharctan.md	MathArctan	961392
+mathceil.md	MathCeil	961834
+mathcos.md	MathCos	962225
+mathsconstants.md	Mathematical Constants	970140
+mathexp.md	MathExp	962557
+mathfloor.md	MathFloor	963020
+mathisvalidnumber.md	MathIsValidNumber	963408
+mathlog.md	MathLog	964019
+mathlog10.md	MathLog10	964526
+mathmax.md	MathMax	965062
+mathmin.md	MathMin	965844
+mathmod.md	MathMod	966628
+mathpow.md	MathPow	968926
+mathrand.md	MathRand	969324
+mathround.md	MathRound	969726
+mathsin.md	MathSin	971907
+mathsqrt.md	MathSqrt	972277
+mathsrand.md	MathSrand	972673
+mathtan.md	MathTan	977080
+messagebox.md	MessageBox	977572
+messbconstants.md	MessageBox dialog window constants	978627
+enum_anchorpoint.md	Methods of Object Binding	477198
+minute.md	Minute	981032
+month.md	Month	981545
+runtime.md	MQL4 programs	1729411
+index.md	MQL4 Reference	867360
+mql5_language.md	MQL5 features	1033178
+mql5_functions.md	MQL5 functions	1029193
+mqlinfointeger.md	MQLInfoInteger	1061227
+mqlinfostring.md	MQLInfoString	1061606
+mqlsetinteger.md	MQLSetInteger	1062788
+mqltick.md	MqlTick	1064275
+namedconstants.md	Named Constants	1065279
+mql5_network.md	Network Functions	1039676
+normalizedouble.md	NormalizeDouble	1067086
+typeconstants.md	Numerical Type Constants	1896048
+obj_arrow.md	OBJ_ARROW	1068837
+obj_arrow_buy.md	OBJ_ARROW_BUY	1079613
+obj_arrow_check.md	OBJ_ARROW_CHECK	1087226
+obj_arrow_down.md	OBJ_ARROW_DOWN	1098002
+obj_arrow_left_price.md	OBJ_ARROW_LEFT_PRICE	1108305
+obj_arrow_right_price.md	OBJ_ARROW_RIGHT_PRICE	1117263
+obj_arrow_sell.md	OBJ_ARROW_SELL	1126250
+obj_arrow_stop.md	OBJ_ARROW_STOP	1133906
+obj_arrow_thumb_down.md	OBJ_ARROW_THUMB_DOWN	1144680
+obj_arrow_thumb_up.md	OBJ_ARROW_THUMB_UP	1155633
+obj_arrow_up.md	OBJ_ARROW_UP	1166474
+obj_bitmap.md	OBJ_BITMAP	1176676
+obj_bitmap_label.md	OBJ_BITMAP_LABEL	1189684
+obj_button.md	OBJ_BUTTON	1204947
+obj_channel.md	OBJ_CHANNEL	1216663
+obj_cycles.md	OBJ_CYCLES	1229249
+obj_edit.md	OBJ_EDIT	1239836
+obj_ellipse.md	OBJ_ELLIPSE	1251761
+obj_event.md	OBJ_EVENT	1263036
+obj_expansion.md	OBJ_EXPANSION	1270667
+obj_fibo.md	OBJ_FIBO	1285225
+obj_fiboarc.md	OBJ_FIBOARC	1298182
+obj_fibochannel.md	OBJ_FIBOCHANNEL	1311264
+obj_fibofan.md	OBJ_FIBOFAN	1325722
+obj_fibotimes.md	OBJ_FIBOTIMES	1338105
+obj_gannfan.md	OBJ_GANNFAN	1350668
+obj_ganngrid.md	OBJ_GANNGRID	1362621
+obj_gannline.md	OBJ_GANNLINE	1375149
+obj_hline.md	OBJ_HLINE	1387960
+obj_label.md	OBJ_LABEL	1395242
+obj_pitchfork.md	OBJ_PITCHFORK	1409074
+obj_rectangle.md	OBJ_RECTANGLE	1421723
+obj_rectangle_label.md	OBJ_RECTANGLE_LABEL	1432889
+obj_regression.md	OBJ_REGRESSION	1444292
+obj_stddevchannel.md	OBJ_STDDEVCHANNEL	1454334
+obj_text.md	OBJ_TEXT	1466090
+obj_trend.md	OBJ_TREND	1475967
+obj_trendbyangle.md	OBJ_TRENDBYANGLE	1487326
+obj_triangle.md	OBJ_TRIANGLE	1498414
+obj_vline.md	OBJ_VLINE	1510522
+newoperator.md	Object Create Operator new	1065422
+deleteoperator.md	Object Delete Operator delete	462546
+mql5_objects.md	Object Functions	1041291
+objects.md	Object Functions	1561338
+object_pointers.md	Object Pointers	1524112
+enum_object_property.md	Object Properties	508481
+enum_object.md	Object Types	507377
+oop.md	Object-Oriented Programming	1588576
+objectcreate.md	ObjectCreate	1529478
+objectdelete.md	ObjectDelete	1535249
+objectdescription.md	ObjectDescription	1538485
+objectfind.md	ObjectFind	1539409
+objectget.md	ObjectGet	1541019
+objectgetdouble.md	ObjectGetDouble	1542063
+objectgetfibodescription.md	ObjectGetFiboDescription	1544453
+objectgetinteger.md	ObjectGetInteger	1545912
+objectgetshiftbyvalue.md	ObjectGetShiftByValue	1548289
+objectgetstring.md	ObjectGetString	1549587
+objectgettimebyvalue.md	ObjectGetTimeByValue	1551970
+objectgetvaluebyshift.md	ObjectGetValueByShift	1553282
+objectgetvaluebytime.md	ObjectGetValueByTime	1554601
+objectmove.md	ObjectMove	1555908
+objectname.md	ObjectName	1559293
+objectconstants.md	Objects Constants	1527757
+objectsdeleteall.md	ObjectsDeleteAll	1565381
+objectset.md	ObjectSet	1568622
+objectsetdouble.md	ObjectSetDouble	1569622
+objectsetfibodescription.md	ObjectSetFiboDescription	1575409
+objectsetinteger.md	ObjectSetInteger	1576263
+objectsetstring.md	ObjectSetString	1582570
+objectsettext.md	ObjectSetText	1584838
+objectstotal.md	ObjectsTotal	1586012
+objecttype.md	ObjectType	1587477
+obsolete.md	Obsolete functions	1587925
+open.md	Open	1591689
+testing.md	Operation of Programs in the Strategy Tester	1861041
+operationoverload.md	Operation Overloading	1592662
+operations.md	Operations and Expressions	1616364
+relation.md	Operations of Relation	1688351
+operators.md	Operators	1617102
+orderproperties.md	Order Properties	1629993
+orderclose.md	OrderClose	1619385
+ordercloseby.md	OrderCloseBy	1620306
+ordercloseprice.md	OrderClosePrice	1621143
+orderclosetime.md	OrderCloseTime	1621777
+ordercomment.md	OrderComment	1622572
+ordercommission.md	OrderCommission	1623063
+orderdelete.md	OrderDelete	1623578
+orderexpiration.md	OrderExpiration	1624233
+orderlots.md	OrderLots	1624742
+ordermagicnumber.md	OrderMagicNumber	1625196
+ordermodify.md	OrderModify	1625727
+orderopenprice.md	OrderOpenPrice	1627762
+orderopentime.md	OrderOpenTime	1628249
+orderprint.md	OrderPrint	1628726
+orderprofit.md	OrderProfit	1629400
+orderselect.md	OrderSelect	1630384
+ordersend.md	OrderSend	1632914
+ordershistorytotal.md	OrdersHistoryTotal	1637773
+orderstoploss.md	OrderStopLoss	1638547
+orderstotal.md	OrdersTotal	1639046
+orderswap.md	OrderSwap	1639723
+ordersymbol.md	OrderSymbol	1640199
+ordertakeprofit.md	OrderTakeProfit	1640688
+orderticket.md	OrderTicket	1641196
+ordertype.md	OrderType	1641637
+otherconstants.md	Other constants	1648308
+other.md	Other Operations	1642351
+overload.md	Overload	1655374
+parameterpass.md	Passing Parameters	1656151
+period.md	Period	1660436
+periodwindow.md	Period	1661192
+periodseconds.md	PeriodSeconds	1660673
+playsound.md	PlaySound	1661461
+point.md	Point	1662009
+pointvar.md	Point	1662270
+polymorphism.md	Polymorphism	1662495
+enum_chart_position.md	Positioning Constants	485472
+rules.md	Precedence Rules	1715201
+compilemacros.md	Predefined Macro Substitutions	344358
+predefined.md	Predefined Variables	1669249
+preprosessor.md	Preprocessor	1672448
+prices.md	Price Constants	1673216
+print.md	Print	1674232
+printformat.md	PrintFormat	1677478
+compilation.md	Program Properties (#property)	339491
+running.md	Programs running	1718566
+double.md	Real Types (double, float)	463599
+this.md	References: Modifier & and Keyword this	1872683
+refreshrates.md	RefreshRates	1686853
+reserved.md	Reserved Words	1689697
+resetlasterror.md	ResetLastError	1689974
+resourcecreate.md	ResourceCreate	1690212
+resourcefree.md	ResourceFree	1693642
+resourcereadimage.md	ResourceReadImage	1694453
+resources.md	Resources	1696138
+resourcesave.md	ResourceSave	1713741
+return.md	Return Operator	1714394
+mql4_programm_info.md	Running MQL4 Program Properties	982038
+errorcodes.md	Runtime Errors	528579
+errors.md	Runtime Errors	538578
+seconds.md	Seconds	1731491
+sendftp.md	SendFTP	1732065
+sendmail.md	SendMail	1733163
+sendnotification.md	SendNotification	1734119
+seriesconst.md	Series Array Identifiers	1741934
+seriesinfointeger.md	SeriesInfoInteger	1742335
+setindexarrow.md	SetIndexArrow	1744141
+setindexbuffer.md	SetIndexBuffer	1745060
+setindexdrawbegin.md	SetIndexDrawBegin	1746690
+setindexemptyvalue.md	SetIndexEmptyValue	1750524
+setindexlabel.md	SetIndexLabel	1751568
+setindexshift.md	SetIndexShift	1753628
+setindexstyle.md	SetIndexStyle	1755195
+setlevelstyle.md	SetLevelStyle	1756166
+setlevelvalue.md	SetLevelValue	1756998
+setusererror.md	SetUserError	1757473
+shortarraytostring.md	ShortArrayToString	1758169
+shorttostring.md	ShortToString	1758840
+signalproperties.md	Signal Properties	1765200
+signalbasegetdouble.md	SignalBaseGetDouble	1759329
+signalbasegetinteger.md	SignalBaseGetInteger	1759781
+signalbasegetstring.md	SignalBaseGetString	1760236
+signalbaseselect.md	SignalBaseSelect	1760688
+signalbasetotal.md	SignalBaseTotal	1762263
+signalinfogetdouble.md	SignalInfoGetDouble	1762506
+signalinfogetinteger.md	SignalInfoGetInteger	1762977
+signalinfogetstring.md	SignalInfoGetString	1763451
+signalinfosetdouble.md	SignalInfoSetDouble	1763922
+signalinfosetinteger.md	SignalInfoSetInteger	1764559
+signalsubscribe.md	SignalSubscribe	1768576
+signalunsubscribe.md	SignalUnsubscribe	1768940
+sleep.md	Sleep	1769218
+enum_ma_method.md	Smoothing Methods	506786
+constants.md	Standard constants, enumerations and structures Standard constants, enumerations and structures	407673
+staticmembers.md	Static Members of a Class	1771404
+static.md	Static Variables	1769839
+mql5_strings.md	String Functions	1052875
+strings.md	String Functions	1804789
+stringconst.md	String Type	1788942
+stringadd.md	StringAdd	1783735
+stringbufferlen.md	StringBufferLen	1785146
+stringcompare.md	StringCompare	1786077
+stringconcatenate.md	StringConcatenate	1787832
+stringfill.md	StringFill	1790947
+stringfind.md	StringFind	1791979
+stringformat.md	StringFormat	1792626
+stringgetchar.md	StringGetChar	1800581
+stringgetcharacter.md	StringGetCharacter	1801144
+stringinit.md	StringInit	1801649
+stringlen.md	StringLen	1802976
+stringreplace.md	StringReplace	1803289
+stringsetchar.md	StringSetChar	1806301
+stringsetcharacter.md	StringSetCharacter	1807288
+stringsplit.md	StringSplit	1809026
+stringsubstr.md	StringSubstr	1810843
+stringtochararray.md	StringToCharArray	1811640
+stringtocolor.md	StringToColor	1813166
+stringtodouble.md	StringToDouble	1813797
+stringtointeger.md	StringToInteger	1814173
+stringtolower.md	StringToLower	1814528
+stringtoshortarray.md	StringToShortArray	1814883
+stringtotime.md	StringToTime	1816001
+stringtoupper.md	StringToUpper	1816534
+stringtrimleft.md	StringTrimLeft	1816888
+stringtrimright.md	StringTrimRight	1817505
+strtodouble.md	StrToDouble	1818130
+strtointeger.md	StrToInteger	1818580
+strtotime.md	StrToTime	1819024
+structtotime.md	StructToTime	1819694
+mqldatetime.md	Structure of the Date Type	1060014
+classes.md	Structures, Classes and Interfaces	295221
+switch.md	Switch Operator	1820661
+symbol.md	Symbol	1822489
+symbolwindow.md	Symbol	1838748
+marketinfoconstants.md	Symbol Properties	944924
+symbolinfodouble.md	SymbolInfoDouble	1827239
+symbolinfointeger.md	SymbolInfoInteger	1829591
+symbolinfosessionquote.md	SymbolInfoSessionQuote	1831940
+symbolinfosessiontrade.md	SymbolInfoSessionTrade	1833155
+symbolinfostring.md	SymbolInfoString	1834356
+symbolinfotick.md	SymbolInfoTick	1835973
+symbolname.md	SymbolName	1836531
+symbolselect.md	SymbolSelect	1837074
+symbolstotal.md	SymbolsTotal	1838248
+syntax.md	Syntax	1839362
+indicators.md	Technical Indicators	875629
+mql5_tech_indicators.md	Technical Indicators	1054662
+terminalclose.md	TerminalClose	1846638
+terminalcompany.md	TerminalCompany	1849655
+terminalinfodouble.md	TerminalInfoDouble	1849978
+terminalinfointeger.md	TerminalInfoInteger	1850389
+terminalinfostring.md	TerminalInfoString	1850798
+terminalname.md	TerminalName	1851246
+terminalpath.md	TerminalPath	1851503
+ternary.md	Ternary Operator ?:	1858221
+testerstatistics.md	TesterStatistics	1860491
+statistics.md	Testing Statistics	1779050
+textgetsize.md	TextGetSize	1864190
+textout.md	TextOut	1864810
+textsetfont.md	TextSetFont	1870236
+virtual.md	The virtual functions	1929362
+time.md	Time	1876803
+timecurrent.md	TimeCurrent	1878012
+timeday.md	TimeDay	1879236
+timedaylightsavings.md	TimeDayLightsavings	1879675
+timedayofweek.md	TimeDayOfWeek	1880035
+timedayofyear.md	TimeDayOfYear	1880580
+timegmt.md	TimeGMT	1881062
+timegmtoffset.md	TimeGMTOffset	1881882
+timehour.md	TimeHour	1882360
+timelocal.md	TimeLocal	1882757
+timeminute.md	TimeMinute	1883521
+timemonth.md	TimeMonth	1883936
+timeseconds.md	TimeSeconds	1884387
+mql5_series.md	Timeseries and Indicators Access	1047934
+series.md	Timeseries and Indicators Access	1735423
+timetostr.md	TimeToStr	1884907
+timetostring.md	TimeToString	1885685
+timetostruct.md	TimeToStruct	1886335
+timeyear.md	TimeYear	1886883
+tradingconstants.md	Trade Constants	1893235
+mql5_trading.md	Trade Functions	1056894
+trading.md	Trade Functions	1890586
+tradepermission.md	Trade Permission	1887332
+enum_trade_return_codes.md	Trade Server Return Codes	522907
+mql5_signals.md	Trade Signals	1051739
+signals.md	Trade Signals	1767687
+translatekey.md	TranslateKey	1894941
+casting.md	Typecasting	108996
+enum_chartevents.md	Types of Chart Events	492760
+uninit.md	Uninitialization Reason Codes	1920040
+uninitializereason.md	UninitializeReason	1922646
+mql4changes.md	Updated MQL4	984747
+codepageusage.md	Use of a Codepage	327989
+typedef.md	User-defined Types	1899991
+variables.md	Variables	1925667
+visible.md	Visibility of Objects	1934767
+variable_scope.md	Visibility Scope and Lifetime of Variables	1922927
+void.md	Void Type and NULL Constant	1938176
+volume.md	Volume	1939032
+webcolors.md	Web Colors	1944576
+webrequest.md	WebRequest	1946965
+windowbarsperchart.md	WindowBarsPerChart	1952453
+windowexpertname.md	WindowExpertName	1952895
+windowfind.md	WindowFind	1953384
+windowfirstvisiblebar.md	WindowFirstVisibleBar	1953942
+windowhandle.md	WindowHandle	1954877
+windowisvisible.md	WindowIsVisible	1955607
+windowondropped.md	WindowOnDropped	1956264
+windowpricemax.md	WindowPriceMax	1957298
+windowpricemin.md	WindowPriceMin	1958431
+windowpriceondropped.md	WindowPriceOnDropped	1959564
+windowredraw.md	WindowRedraw	1960347
+windowscreenshot.md	WindowScreenShot	1961008
+windowstotal.md	WindowsTotal	1963106
+windowtimeondropped.md	WindowTimeOnDropped	1963441
+windowxondropped.md	WindowXOnDropped	1964219
+windowyondropped.md	WindowYOnDropped	1964844
+wingdings.md	Wingdings	1965507
+mql5_eventfunctions.md	Working with Events	1022633
+mql5_opencl.md	Working with OpenCL	1044337
+mql5_optimization_frames.md	Working with Optimization Results	1046077
+year.md	Year	1966398
+zeromemory.md	ZeroMemory	1966782
